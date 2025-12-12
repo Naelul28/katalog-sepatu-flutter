@@ -9,6 +9,10 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
+  firebase_core: ^2.24.2
+  firebase_database: ^10.4.0  # Ganti firestore jadi ini
+  intl: ^0.18.1
+  image_picker: ^1.0.5
 
 dev_dependencies:
   flutter_test:

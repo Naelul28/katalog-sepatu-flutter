@@ -1,7 +1,7 @@
 // lib/screens/dashboard_screen.dart
 
 import 'package:flutter/material.dart';
-import 'package:sepatu_app/screens/product_list_screen.dart';
+import 'package:sepatu_app/screens/home_screen.dart'; // UBAH INI: Import HomeScreen baru
 
 class DashboardScreen extends StatelessWidget {
   const DashboardScreen({super.key});
@@ -39,11 +39,12 @@ class DashboardScreen extends StatelessWidget {
               const SizedBox(height: 40),
               ElevatedButton(
                 onPressed: () {
-                 
+                  // UBAH BAGIAN INI:
+                  // Arahkan ke HomeScreen, bukan ProductListScreen
                   Navigator.pushReplacement(
                     context,
                     MaterialPageRoute(
-                      builder: (context) => const ProductListScreen(),
+                      builder: (context) => const HomeScreen(),
                     ),
                   );
                 },
